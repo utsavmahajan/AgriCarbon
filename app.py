@@ -10,7 +10,7 @@ from google import genai
 from google.genai import types
 from typing import List, Optional
 
-client = genai.Client(api_key="AIzaSyA654PU1xx8cwcy96RdaKkInbmKCgXl0MU")
+client = genai.Client(api_key="xxxxxxxx")
 # --- CHAT DATA MODELS ---
 # --- CHAT DATA MODELS ---
 class ChatMessage(BaseModel):
